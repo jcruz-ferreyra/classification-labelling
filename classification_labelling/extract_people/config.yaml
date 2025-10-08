@@ -1,0 +1,10 @@
+dataset_folder: raw/drone_frames/pascal_voc/
+output_folder: raw/drone_people2
+
+polygons_json_filename: closeness_polygons.json
+
+motorcycle_iou_threshold: 0.1
+
+minimum_side: 50
+
+det_padding: 2
