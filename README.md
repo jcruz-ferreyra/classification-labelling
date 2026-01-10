@@ -187,8 +187,6 @@ This pattern provides:
 
 ## How It Works
 
-## How It Works
-
 ### Task 1: [Extract People](classification_labelling/extract_people)
 
 Extracts person crops from detection datasets with spatial filtering and automatic motorcyclist separation.
@@ -273,6 +271,7 @@ If you use this tool in your research, please cite:
 ### License
 
 MIT License - see [LICENSE](LICENSE) file for details.
+
 
 
 
